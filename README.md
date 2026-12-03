@@ -1,5 +1,8 @@
 # AetherBPM
 
+[![CI](https://github.com/sh00r3k/aether-bpm-dotnet/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sh00r3k/aether-bpm-dotnet/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A 16-project, zero-external-dependency `.NET 10` modular monolith implementing an enterprise Document Management & Multi-Stage Approval Workflow engine.
 
 Every subsystem—from copy-on-write MVCC transactions with nested savepoints and a SHA-256 hash-chained audit ledger to expression-compiled dynamic schemas, hierarchical ACLs with temporary deputy substitutions, two-tier tag-epoch caching, and a transactional Outbox/Inbox + Dead-Letter Queue—is implemented directly against the `.NET 10` Base Class Library (`NuGet.Config` clears all external feeds for deterministic, hermetic builds).
