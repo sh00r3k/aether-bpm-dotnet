@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Aether.Abstractions\Aether.Abstractions.csproj" />
+    <ProjectReference Include="..\Aether.Ambient\Aether.Ambient.csproj" />
+    <ProjectReference Include="..\Aether.Metadata.Abstractions\Aether.Metadata.Abstractions.csproj" />
+    <ProjectReference Include="..\Aether.Metadata.Runtime\Aether.Metadata.Runtime.csproj" />
+    <ProjectReference Include="..\Aether.Access.Abstractions\Aether.Access.Abstractions.csproj" />
+    <ProjectReference Include="..\Aether.Access.Engine\Aether.Access.Engine.csproj" />
+    <ProjectReference Include="..\Aether.Persistence\Aether.Persistence.csproj" />
+    <ProjectReference Include="..\Aether.Messaging.Abstractions\Aether.Messaging.Abstractions.csproj" />
+    <ProjectReference Include="..\Aether.Audit.Abstractions\Aether.Audit.Abstractions.csproj" />
+  </ItemGroup>
+</Project>
